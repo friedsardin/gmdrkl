@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>E-namecard</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <p id="status" role="status">Loading…</p>
+  <main id="card" hidden>
+    <div class="top">
+      <img id="logo" alt="Logo" hidden>
+      <div id="number" aria-label="Panel number"></div>
+    </div>
+    <div>
+      <h1 id="title"></h1>
+      <p id="motto"></p>
+    </div>
+    <div id="qr"></div>
+    <a id="website"></a>
+  </main>
+  <script src="qrcode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
