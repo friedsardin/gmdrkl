@@ -36,6 +36,10 @@ async function loadCard() {
   $("website").href = /^https?:\/\//.test(site) ? site : `https://${site}`;
 
   showQR(value("link"), panel.getAttribute("qrimage"));
+  const i = panels.indexOf(panel);
+  for (const [id, other] of [["prev", panels[i - 1]], ["next", panels[i + 1]]]) {
+    if (other) $(id).href = `?p=${encodeURIComponent(other.getAttribute("id"))}`;
+  }
   $("status").textContent = "";
   $("card").hidden = false;
 }

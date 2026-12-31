@@ -22,7 +22,7 @@ body {
 .top { display: flex; align-items: center; gap: 20px; }
 #logo { width: 84px; height: 84px; object-fit: contain; }
 #number { font-size: 6rem; line-height: 1; font-weight: 300; }
-h1 { margin: 0; font-size: 2rem; color: #ffa52c; text-transform: uppercase; }
+h1 { margin: 0; font-size: 2.5rem; color: #ffa52c; text-transform: uppercase; }
 #motto { margin: 4px 0 0; font-style: italic; letter-spacing: .08em; }
 #qr { width: min(100%, 240px, 36svh); aspect-ratio: 1; background: #fff; border-radius: 8px; overflow: hidden; }
 #qr svg, #qr img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -30,3 +30,15 @@ h1 { margin: 0; font-size: 2rem; color: #ffa52c; text-transform: uppercase; }
   align-self: stretch; padding: 10px; border-radius: 8px; background: #111;
   color: #ffa52c; text-decoration: none; overflow-wrap: anywhere;
 }
+
+body { gap: 6px; padding-left: 6px; padding-right: 6px; }
+#card { min-width: 0; padding: 20px 12px; }
+h1 { font-size: 1.6rem; }
+
+.arrow {
+  flex: 0 0 52px; height: 52px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.2rem; text-decoration: none;
+  background: #232323; box-shadow: 0 4px 12px #0008;
+}
+.arrow:not([href]) { opacity: .3; }

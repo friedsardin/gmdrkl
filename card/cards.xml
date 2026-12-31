@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cards title="My Gallery" motto="Every picture tells a story" website="www.example.net" logo="logo.svg">
-  <panel id="1" link="https://www.example.net/q?p=1"/>
-  <panel id="2" link="https://www.example.net/q?p=2"/>
-  <panel id="3" link="https://www.example.net/q?p=3"/>
-  <panel id="4" link="https://www.example.net/q?p=4"/>
-  <panel id="5" link="https://www.example.net/q?p=5"/>
-  <panel id="6" link="https://www.example.net/q?p=6"/>
-  <panel id="7" link="https://www.example.net/q?p=7"/>
+<cards title="Muzium DiRaja Kuala Lumpur" motto="Kuala Lumpur Royal Museum" website="friedsardin.github.io" logo="logo.svg">
+  <panel id="1" link="https://friedsardin.github.io/gmdrkl/?p=1"/>
+  <panel id="2" link="https://friedsardin.github.io/gmdrkl/?p=2"/>
+  <panel id="3" link="https://friedsardin.github.io/gmdrkl/?p=3"/>
+  <panel id="4" link="https://friedsardin.github.io/gmdrkl/?p=4"/>
+  <panel id="5" link="https://friedsardin.github.io/gmdrkl/?p=5"/>
+  <panel id="6" link="https://friedsardin.github.io/gmdrkl/?p=6"/>
+  <panel id="7" link="https://friedsardin.github.io/gmdrkl/?p=7"/>
 </cards>
