@@ -1,1 +1,1 @@
-# Muzium DiRaja Kuala Lumour Galeri
+# Galeri Muzium DiRaja Kuala Lumpur
