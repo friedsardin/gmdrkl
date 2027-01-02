@@ -20,7 +20,9 @@ async function loadGallery() {
       panel: Number(el.getAttribute("panel")),
       frame: Number(el.getAttribute("frame")),
       image: el.getAttribute("image"),
-      caption: el.getAttribute("caption") || ""
+      caption: el.getAttribute("caption") || "",
+      // 1 = keep the top, 0 = middle, -1 = keep the bottom
+      yOffset: Math.max(-1, Math.min(1, Number(el.getAttribute("y-offset")) || 0))
     };
     if (!(item.panel >= 1 && item.frame >= 1)) continue;
     if (!panels.has(item.panel)) panels.set(item.panel, []);
@@ -49,6 +51,7 @@ function showPanel(p) {
     const img = new Image();
     img.src = item.image;
     img.alt = item.caption;
+    img.style.objectPosition = `50% ${(1 - item.yOffset) * 50}%`;
     btn.append(img);
     btn.onclick = () => {
       history.replaceState(null, "", `?p=${p}&f=${item.frame}`);

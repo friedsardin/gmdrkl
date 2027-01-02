@@ -30,8 +30,8 @@ main { flex: 1; min-height: 0; width: 100%; max-width: 480px; display: flex; fle
   background: var(--mat); border: 3px solid var(--frame);
 }
 .frame img {
-  position: absolute; top: 4px; left: 4px;
-  width: calc(100% - 8px); height: calc(100% - 8px);
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 100%;
   object-fit: cover;   /* fills the frame, crops the edges */
 }
 
