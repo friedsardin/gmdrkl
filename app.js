@@ -59,12 +59,12 @@ function showPanel(p) {
   }));
   $("status").textContent = items.length ? "" : "No pictures in this panel yet.";
 
-  $("prev").disabled = p === 1;
+  /*$("prev").disabled = p === 1;
   $("next").disabled = p === total;
   [...$("dots").children].forEach((dot, i) => {
     if (i + 1 === p) dot.setAttribute("aria-current", "page");
     else dot.removeAttribute("aria-current");
-  });
+  });*/
 }
 
 function openPopup(item) {
@@ -97,17 +97,17 @@ function render() {
 $("popup").addEventListener("hidden.bs.modal", () => {
   history.replaceState(null, "", `?p=${current}`);
 });
-$("prev").onclick = () => goTo(current - 1);
-$("next").onclick = () => goTo(current + 1);
+//$("prev").onclick = () => goTo(current - 1);
+//$("next").onclick = () => goTo(current + 1);
 addEventListener("popstate", render);
 
 loadGallery().then(() => {
-  for (let i = 1; i <= total; i++) {
+  /*for (let i = 1; i <= total; i++) {
     const dot = document.createElement("button");
     dot.setAttribute("aria-label", `Panel ${i}`);
     dot.onclick = () => goTo(i);
     $("dots").append(dot);
-  }
+  }*/
   render();
 }).catch(err => {
   $("status").textContent = `Couldn't load the gallery: ${err.message}`;
