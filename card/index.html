@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -8,20 +8,22 @@
 </head>
 <body>
   <p id="status" role="status">Loading…</p>
-  <a id="prev" class="arrow" aria-label="Previous panel">⬅️</a>
+  <nav id="nav" hidden>
+    <a id="prev" class="arrow" aria-label="Previous panel">⬅️</a>
+    <div id="number" aria-label="Panel number"></div>
+    <a id="next" class="arrow" aria-label="Next panel">➡️</a>
+  </nav>
   <main id="card" hidden>
-    <div class="top">
-      <img id="logo" alt="Logo" hidden>
-      <div id="number" aria-label="Panel number"></div>
-    </div>
-    <div>
+    <header>
       <h1 id="title"></h1>
-      <p id="motto"></p>
-    </div>
+      <p id="motto" class="en" lang="en"></p>
+    </header>
     <div id="qr"></div>
-    <a id="website"></a>
+    <footer>
+      <p class="scan">Imbas Saya</p>
+      <p class="en" lang="en">Scan Me</p>
+    </footer>
   </main>
-  <a id="next" class="arrow" aria-label="Next panel">➡️</a>
   <script src="qrcode.js"></script>
   <script src="app.js"></script>
 </body>
